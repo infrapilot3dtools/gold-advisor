@@ -16,7 +16,7 @@ jobs:
       - name: Build site
         run: |
           mkdir -p _site
-          cp index.html manifest.webmanifest sw.js icon.svg _site/
+          cp index.html manifest.webmanifest manifest-v2.webmanifest sw.js icon.svg _site/
           base64 -d og.png.b64 > _site/og.png
           for n in icon-192 icon-512 icon-maskable-512 apple-touch-icon; do base64 -d $n.png.b64 > _site/$n.png; done
       - uses: actions/configure-pages@v5
